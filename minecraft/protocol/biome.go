@@ -144,7 +144,10 @@ type BiomeDefinition struct {
 	NameIndex int16
 	// BiomeID is the biome ID.
 	//
-	// Added: v1.21.80, Changed: v1.21.120
+	// Added: v1.21.80, Changed: v1.21.100
+	// 自 v1.21.100 起，BiomeID 从 Optional[uint16] 改为 int16。
+	//
+	// Since v1.21.100, BiomeID changed from Optional[uint16] to int16.
 	BiomeID int16
 	// Temperature is the temperature of the biome, used for weather, biome behaviours and sky colour.
 	//
@@ -206,6 +209,15 @@ type BiomeDefinition struct {
 func (x *BiomeDefinition) Marshal(r IO) {
 	r.Int16(&x.NameIndex)
 	r.Int16(&x.BiomeID)
+	if r.Protocol() >= Protocol1v21v100 {
+		r.Int16(&x.BiomeID)
+	} else {
+		biomeID := Option(uint16(x.BiomeID))
+		OptionalFunc(r, &biomeID, r.Uint16)
+		if val, ok := biomeID.Value(); ok {
+			x.BiomeID = int16(val)
+		}
+	}
 	r.Float32(&x.Temperature)
 	r.Float32(&x.Downfall)
 	if r.Protocol() >= Protocol1v21v110 {
