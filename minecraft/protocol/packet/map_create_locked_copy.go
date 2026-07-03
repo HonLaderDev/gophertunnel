@@ -1,7 +1,7 @@
 package packet
 
 import (
-	"github.com/Yeah114/gophertunnel/minecraft/protocol"
+	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
 )
 
 // MapCreateLockedCopy is sent by the client to create a locked copy of one map into another map. In vanilla,

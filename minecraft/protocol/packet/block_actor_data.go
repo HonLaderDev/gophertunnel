@@ -1,8 +1,8 @@
 package packet
 
 import (
-	"github.com/Yeah114/gophertunnel/minecraft/nbt"
-	"github.com/Yeah114/gophertunnel/minecraft/protocol"
+	"github.com/RedLaderDev/gophertunnel/minecraft/nbt"
+	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
 )
 
 // BlockActorData is sent by the server to update data of a block entity client-side, for example the data of

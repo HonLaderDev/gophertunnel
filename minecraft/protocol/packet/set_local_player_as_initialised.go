@@ -1,7 +1,7 @@
 package packet
 
 import (
-	"github.com/Yeah114/gophertunnel/minecraft/protocol"
+	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
 )
 
 // SetLocalPlayerAsInitialised is sent by the client in response to a PlayStatus packet with the status set

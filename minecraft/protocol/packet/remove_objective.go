@@ -1,7 +1,7 @@
 package packet
 
 import (
-	"github.com/Yeah114/gophertunnel/minecraft/protocol"
+	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
 )
 
 // RemoveObjective is sent by the server to remove a scoreboard objective. It is used to stop showing a

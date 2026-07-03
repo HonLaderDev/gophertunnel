@@ -1,7 +1,7 @@
 package packet
 
 import (
-	"github.com/Yeah114/gophertunnel/minecraft/protocol"
+	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
 )
 
 // SetActorData is sent by the server to update the entity metadata of an entity. It includes flags such as

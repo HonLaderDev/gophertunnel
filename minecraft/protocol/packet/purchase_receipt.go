@@ -1,7 +1,7 @@
 package packet
 
 import (
-	"github.com/Yeah114/gophertunnel/minecraft/protocol"
+	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
 )
 
 // PurchaseReceipt is sent by the client to the server to notify the server it purchased an item from the

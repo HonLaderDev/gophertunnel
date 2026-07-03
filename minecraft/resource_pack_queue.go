@@ -4,8 +4,8 @@ import (
 	"bytes"
 	"fmt"
 
-	"github.com/Yeah114/gophertunnel/minecraft/protocol/packet"
-	"github.com/Yeah114/gophertunnel/minecraft/resource"
+	"github.com/RedLaderDev/gophertunnel/minecraft/protocol/packet"
+	"github.com/RedLaderDev/gophertunnel/minecraft/resource"
 )
 
 // resourcePackQueue is used to aid in the handling of resource pack queueing and downloading. Only one

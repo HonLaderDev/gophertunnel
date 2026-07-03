@@ -1,8 +1,8 @@
 package packet
 
 import (
-	"github.com/Yeah114/gophertunnel/minecraft/nbt"
-	"github.com/Yeah114/gophertunnel/minecraft/protocol"
+	"github.com/RedLaderDev/gophertunnel/minecraft/nbt"
+	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
 )
 
 // AddVolumeEntity sends a volume entity's definition and metadata from server to client.

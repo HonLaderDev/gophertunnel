@@ -1,6 +1,6 @@
 package packet
 
-import "github.com/Yeah114/gophertunnel/minecraft/protocol"
+import "github.com/RedLaderDev/gophertunnel/minecraft/protocol"
 
 // SetMovementAuthority is sent by the server to change the movement authority mode.
 type SetMovementAuthority struct {

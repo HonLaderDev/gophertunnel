@@ -3,8 +3,8 @@ package minecraft
 import (
 	"io"
 
-	"github.com/Yeah114/gophertunnel/minecraft/protocol"
-	"github.com/Yeah114/gophertunnel/minecraft/protocol/packet"
+	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
+	"github.com/RedLaderDev/gophertunnel/minecraft/protocol/packet"
 )
 
 // Protocol 表示通过网络通信时使用的 Minecraft 协议。它由一组唯一的数据包组成，这组数据包

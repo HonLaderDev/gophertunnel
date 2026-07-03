@@ -1,6 +1,6 @@
 package packet
 
-import "github.com/Yeah114/gophertunnel/minecraft/protocol"
+import "github.com/RedLaderDev/gophertunnel/minecraft/protocol"
 
 // UpdateBlockProperties is reserved for the legacy update block properties packet.
 type UpdateBlockProperties struct{}

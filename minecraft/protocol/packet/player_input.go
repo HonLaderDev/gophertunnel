@@ -1,6 +1,6 @@
 package packet
 
-import "github.com/Yeah114/gophertunnel/minecraft/protocol"
+import "github.com/RedLaderDev/gophertunnel/minecraft/protocol"
 
 // PlayerInput is sent by the client to send movement input in older input modes.
 //

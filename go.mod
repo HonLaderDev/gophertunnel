@@ -1,4 +1,4 @@
-module github.com/Yeah114/gophertunnel
+module github.com/RedLaderDev/gophertunnel
 
 go 1.24.0
 

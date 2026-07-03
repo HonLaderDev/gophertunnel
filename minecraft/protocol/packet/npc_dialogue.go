@@ -1,6 +1,6 @@
 package packet
 
-import "github.com/Yeah114/gophertunnel/minecraft/protocol"
+import "github.com/RedLaderDev/gophertunnel/minecraft/protocol"
 
 const (
 	NPCDialogueActionOpen int32 = iota

@@ -1,6 +1,6 @@
 package packet
 
-import "github.com/Yeah114/gophertunnel/minecraft/protocol"
+import "github.com/RedLaderDev/gophertunnel/minecraft/protocol"
 
 // ActorFall is sent by the client when an actor falls.
 //

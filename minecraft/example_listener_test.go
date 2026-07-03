@@ -3,8 +3,8 @@ package minecraft_test
 import (
 	"fmt"
 
-	"github.com/Yeah114/gophertunnel/minecraft"
-	"github.com/Yeah114/gophertunnel/minecraft/protocol/packet"
+	"github.com/RedLaderDev/gophertunnel/minecraft"
+	"github.com/RedLaderDev/gophertunnel/minecraft/protocol/packet"
 )
 
 func ExampleListen() {

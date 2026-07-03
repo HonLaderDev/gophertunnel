@@ -1,6 +1,6 @@
 package protocol
 
-import "github.com/Yeah114/gophertunnel/minecraft/nbt"
+import "github.com/RedLaderDev/gophertunnel/minecraft/nbt"
 
 const (
 	ItemEntryVersionLegacy = iota

@@ -1,8 +1,8 @@
 package packet
 
 import (
-	"github.com/Yeah114/gophertunnel/minecraft/nbt"
-	"github.com/Yeah114/gophertunnel/minecraft/protocol"
+	"github.com/RedLaderDev/gophertunnel/minecraft/nbt"
+	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
 )
 
 // CameraPresets gives the client a list of custom camera presets.

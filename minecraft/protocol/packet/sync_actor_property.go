@@ -1,8 +1,8 @@
 package packet
 
 import (
-	"github.com/Yeah114/gophertunnel/minecraft/nbt"
-	"github.com/Yeah114/gophertunnel/minecraft/protocol"
+	"github.com/RedLaderDev/gophertunnel/minecraft/nbt"
+	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
 )
 
 // SyncActorProperty is an alternative to synced actor data.

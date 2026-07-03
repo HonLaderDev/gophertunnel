@@ -1,8 +1,8 @@
 package packet
 
 import (
-	"github.com/Yeah114/gophertunnel/minecraft/nbt"
-	"github.com/Yeah114/gophertunnel/minecraft/protocol"
+	"github.com/RedLaderDev/gophertunnel/minecraft/nbt"
+	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
 )
 
 // EditorNetwork is a packet sent from the server to the client and vise-versa to communicate editor-mode related

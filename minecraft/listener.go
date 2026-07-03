@@ -16,12 +16,12 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/Yeah114/gophertunnel/minecraft/internal"
-	"github.com/Yeah114/gophertunnel/minecraft/protocol"
-	"github.com/Yeah114/gophertunnel/minecraft/protocol/login"
-	"github.com/Yeah114/gophertunnel/minecraft/protocol/packet"
-	"github.com/Yeah114/gophertunnel/minecraft/resource"
-	"github.com/Yeah114/gophertunnel/minecraft/service"
+	"github.com/RedLaderDev/gophertunnel/minecraft/internal"
+	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
+	"github.com/RedLaderDev/gophertunnel/minecraft/protocol/login"
+	"github.com/RedLaderDev/gophertunnel/minecraft/protocol/packet"
+	"github.com/RedLaderDev/gophertunnel/minecraft/resource"
+	"github.com/RedLaderDev/gophertunnel/minecraft/service"
 	"github.com/coreos/go-oidc/v3/oidc"
 	"golang.org/x/oauth2"
 )

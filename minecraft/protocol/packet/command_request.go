@@ -3,7 +3,7 @@ package packet
 import (
 	"fmt"
 
-	"github.com/Yeah114/gophertunnel/minecraft/protocol"
+	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
 )
 
 // CommandRequest is sent by the client to request the execution of a server-side command. Although some

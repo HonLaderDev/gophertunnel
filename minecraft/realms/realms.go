@@ -9,8 +9,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/Yeah114/gophertunnel/minecraft/auth"
-	"github.com/Yeah114/gophertunnel/minecraft/protocol"
+	"github.com/RedLaderDev/gophertunnel/minecraft/auth"
+	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
 	"golang.org/x/oauth2"
 )
 

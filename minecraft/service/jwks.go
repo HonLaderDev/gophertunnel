@@ -12,7 +12,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Yeah114/gophertunnel/minecraft/service/internal"
+	"github.com/RedLaderDev/gophertunnel/minecraft/service/internal"
 	"github.com/go-jose/go-jose/v4"
 )
 

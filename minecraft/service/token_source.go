@@ -6,7 +6,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Yeah114/gophertunnel/minecraft/auth"
+	"github.com/RedLaderDev/gophertunnel/minecraft/auth"
 	"github.com/df-mc/go-playfab"
 	"github.com/df-mc/go-playfab/title"
 	"github.com/df-mc/go-xsapi"

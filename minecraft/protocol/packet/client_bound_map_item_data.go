@@ -3,7 +3,7 @@ package packet
 import (
 	"image/color"
 
-	"github.com/Yeah114/gophertunnel/minecraft/protocol"
+	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
 )
 
 const (
