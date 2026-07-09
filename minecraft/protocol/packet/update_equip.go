@@ -1,7 +1,7 @@
 package packet
 
 import (
-	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
+	"github.com/HonLaderDev/gophertunnel/minecraft/protocol"
 )
 
 // UpdateEquip is sent by the server to the client upon opening a horse inventory. It is used to set the

@@ -1,7 +1,7 @@
 package packet
 
 import (
-	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
+	"github.com/HonLaderDev/gophertunnel/minecraft/protocol"
 )
 
 // InventoryContent is sent by the server to update the full content of a particular inventory. It is usually

@@ -1,7 +1,7 @@
 package packet
 
 import (
-	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
+	"github.com/HonLaderDev/gophertunnel/minecraft/protocol"
 )
 
 // LecternUpdate is sent by the client to update the server on which page was opened in a book on a lectern,

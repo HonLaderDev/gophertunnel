@@ -1,6 +1,6 @@
 package packet
 
-import "github.com/RedLaderDev/gophertunnel/minecraft/protocol"
+import "github.com/HonLaderDev/gophertunnel/minecraft/protocol"
 
 // TickSync is sent to synchronise client and server tick timestamps.
 //

@@ -1,7 +1,7 @@
 package packet
 
 import (
-	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
+	"github.com/HonLaderDev/gophertunnel/minecraft/protocol"
 )
 
 // CameraAimAssistActorPriority is sent by the server to define actor-specific aim assist priorities.

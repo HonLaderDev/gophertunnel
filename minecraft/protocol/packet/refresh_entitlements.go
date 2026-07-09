@@ -1,7 +1,7 @@
 package packet
 
 import (
-	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
+	"github.com/HonLaderDev/gophertunnel/minecraft/protocol"
 )
 
 // RefreshEntitlements is sent by the client to the server to refresh the entitlements of the player.

@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/RedLaderDev/gophertunnel/minecraft/internal"
+	"github.com/HonLaderDev/gophertunnel/minecraft/internal"
 )
 
 // Encoder handles the encoding of Minecraft packets that are sent to an io.Writer. The packets are compressed

@@ -1,6 +1,6 @@
 package packet
 
-import "github.com/RedLaderDev/gophertunnel/minecraft/protocol"
+import "github.com/HonLaderDev/gophertunnel/minecraft/protocol"
 
 // CompressedBiomeDefinitionList is sent by the server to send compressed biome definitions to the client.
 //

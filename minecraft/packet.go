@@ -5,7 +5,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/RedLaderDev/gophertunnel/minecraft/protocol/packet"
+	"github.com/HonLaderDev/gophertunnel/minecraft/protocol/packet"
 )
 
 // packetData holds the data of a Minecraft packet.

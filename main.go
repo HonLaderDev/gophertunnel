@@ -6,8 +6,8 @@ import (
 	"os"
 	"sync"
 
-	"github.com/RedLaderDev/gophertunnel/minecraft"
-	"github.com/RedLaderDev/gophertunnel/minecraft/auth"
+	"github.com/HonLaderDev/gophertunnel/minecraft"
+	"github.com/HonLaderDev/gophertunnel/minecraft/auth"
 	"github.com/pelletier/go-toml"
 	"golang.org/x/oauth2"
 )

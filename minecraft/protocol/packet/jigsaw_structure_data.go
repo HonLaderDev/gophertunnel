@@ -1,8 +1,8 @@
 package packet
 
 import (
-	"github.com/RedLaderDev/gophertunnel/minecraft/nbt"
-	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
+	"github.com/HonLaderDev/gophertunnel/minecraft/nbt"
+	"github.com/HonLaderDev/gophertunnel/minecraft/protocol"
 )
 
 // JigsawStructureData is sent by the server to let the client know all the rules for jigsaw structures.

@@ -15,8 +15,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
-	"github.com/RedLaderDev/gophertunnel/minecraft/service/internal"
+	"github.com/HonLaderDev/gophertunnel/minecraft/protocol"
+	"github.com/HonLaderDev/gophertunnel/minecraft/service/internal"
 	"github.com/coreos/go-oidc/v3/oidc"
 	"github.com/google/uuid"
 	"golang.org/x/text/language"

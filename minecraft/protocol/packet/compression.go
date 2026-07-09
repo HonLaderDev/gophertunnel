@@ -7,7 +7,7 @@ import (
 	"math"
 	"sync"
 
-	"github.com/RedLaderDev/gophertunnel/minecraft/internal"
+	"github.com/HonLaderDev/gophertunnel/minecraft/internal"
 	"github.com/klauspost/compress/flate"
 	"github.com/klauspost/compress/snappy"
 )

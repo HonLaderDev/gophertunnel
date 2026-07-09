@@ -1,8 +1,8 @@
 package packet
 
 import (
-	"github.com/RedLaderDev/gophertunnel/minecraft/nbt"
-	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
+	"github.com/HonLaderDev/gophertunnel/minecraft/nbt"
+	"github.com/HonLaderDev/gophertunnel/minecraft/protocol"
 	"github.com/go-gl/mathgl/mgl32"
 	"github.com/google/uuid"
 )

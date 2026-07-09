@@ -10,7 +10,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
+	"github.com/HonLaderDev/gophertunnel/minecraft/protocol"
 	"golang.org/x/oauth2"
 )
 

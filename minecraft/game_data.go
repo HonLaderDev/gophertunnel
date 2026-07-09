@@ -1,7 +1,7 @@
 package minecraft
 
 import (
-	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
+	"github.com/HonLaderDev/gophertunnel/minecraft/protocol"
 	"github.com/go-gl/mathgl/mgl32"
 )
 

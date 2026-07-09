@@ -8,7 +8,7 @@ import (
 	"net/url"
 	"sync"
 
-	"github.com/RedLaderDev/gophertunnel/minecraft/service/internal"
+	"github.com/HonLaderDev/gophertunnel/minecraft/service/internal"
 )
 
 // Environment represents the configuration for a network service in Minecraft: Bedrock Edition.

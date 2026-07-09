@@ -1,6 +1,6 @@
 package packet
 
-import "github.com/RedLaderDev/gophertunnel/minecraft/protocol"
+import "github.com/HonLaderDev/gophertunnel/minecraft/protocol"
 
 // PrimitiveShapes is a packet sent by the server to instruct the client to render one or more shapes in the world.
 // Shapes can be added, removed or updated based on the data provided individually.

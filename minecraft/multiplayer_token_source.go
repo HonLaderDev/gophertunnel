@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/RedLaderDev/gophertunnel/minecraft/service"
+	"github.com/HonLaderDev/gophertunnel/minecraft/service"
 	"golang.org/x/oauth2"
 )
 

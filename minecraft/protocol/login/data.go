@@ -11,7 +11,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
+	"github.com/HonLaderDev/gophertunnel/minecraft/protocol"
 	"github.com/google/uuid"
 	"golang.org/x/text/language"
 )

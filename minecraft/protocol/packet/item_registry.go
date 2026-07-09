@@ -1,8 +1,8 @@
 package packet
 
 import (
-	"github.com/RedLaderDev/gophertunnel/minecraft/nbt"
-	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
+	"github.com/HonLaderDev/gophertunnel/minecraft/nbt"
+	"github.com/HonLaderDev/gophertunnel/minecraft/protocol"
 )
 
 // ItemRegistry is sent by the server to send the client a list of available items and attach client-side

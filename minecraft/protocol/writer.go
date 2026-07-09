@@ -10,8 +10,8 @@ import (
 	"sort"
 	"unsafe"
 
-	"github.com/RedLaderDev/gophertunnel/minecraft/internal"
-	"github.com/RedLaderDev/gophertunnel/minecraft/nbt"
+	"github.com/HonLaderDev/gophertunnel/minecraft/internal"
+	"github.com/HonLaderDev/gophertunnel/minecraft/nbt"
 	"github.com/go-gl/mathgl/mgl32"
 	"github.com/google/uuid"
 )

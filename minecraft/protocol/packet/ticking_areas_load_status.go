@@ -1,6 +1,6 @@
 package packet
 
-import "github.com/RedLaderDev/gophertunnel/minecraft/protocol"
+import "github.com/HonLaderDev/gophertunnel/minecraft/protocol"
 
 // TickingAreasLoadStatus is sent by the server to the client to notify the client of a ticking area's loading status.
 //

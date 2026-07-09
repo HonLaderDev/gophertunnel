@@ -18,12 +18,12 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/RedLaderDev/gophertunnel/minecraft/internal"
-	"github.com/RedLaderDev/gophertunnel/minecraft/protocol"
-	"github.com/RedLaderDev/gophertunnel/minecraft/protocol/login"
-	"github.com/RedLaderDev/gophertunnel/minecraft/protocol/packet"
-	"github.com/RedLaderDev/gophertunnel/minecraft/resource"
-	"github.com/RedLaderDev/gophertunnel/minecraft/text"
+	"github.com/HonLaderDev/gophertunnel/minecraft/internal"
+	"github.com/HonLaderDev/gophertunnel/minecraft/protocol"
+	"github.com/HonLaderDev/gophertunnel/minecraft/protocol/login"
+	"github.com/HonLaderDev/gophertunnel/minecraft/protocol/packet"
+	"github.com/HonLaderDev/gophertunnel/minecraft/resource"
+	"github.com/HonLaderDev/gophertunnel/minecraft/text"
 	"github.com/coreos/go-oidc/v3/oidc"
 	"github.com/go-jose/go-jose/v4"
 	"github.com/go-jose/go-jose/v4/jwt"
@@ -1350,7 +1350,7 @@ func (conn *Conn) handleRequestChunkRadius(pk *packet.RequestChunkRadius) error 
 	conn.gameData.ChunkRadius = pk.ChunkRadius
 	// Clients pre-1.21.80 crash when not sending all biomes, due to achievements assuming all biomes are present.
 	// To maintain backwards compatibility, we send empty biomes so the protocol can handle legacy biome data
-	// for older clients (see: https://github.com/RedLaderDev/gophertunnel/blob/a61732e9cb7bc04e5e7dd961ad4fea597f1229dc/minecraft/conn.go#L1274-L1278).
+	// for older clients (see: https://github.com/HonLaderDev/gophertunnel/blob/a61732e9cb7bc04e5e7dd961ad4fea597f1229dc/minecraft/conn.go#L1274-L1278).
 	_ = conn.WritePacket(&packet.BiomeDefinitionList{})
 	_ = conn.WritePacket(&packet.PlayStatus{Status: packet.PlayStatusPlayerSpawn})
 	_ = conn.WritePacket(&packet.CreativeContent{})
